@@ -71,7 +71,7 @@
     show();
   }
 
-  function show() { screen.textContent = current; }
+  function show() { screen.textContent = operator ? previous + ' ' + operator + ' ' + (fresh ? '' : current) : current; }
 
   document.querySelectorAll('button').forEach(btn =>
     btn.addEventListener('click', () => press(btn.textContent)));
